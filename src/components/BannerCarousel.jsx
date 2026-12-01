@@ -100,7 +100,7 @@ export default function BannerCarousel({ onOpenDemoModal }) {
                 <ArrowRight className="w-4 h-4" />
               </button>
 
-              <div className="hidden xs:flex items-center gap-1.5 text-xs font-bold text-white/90 bg-black/20 backdrop-blur px-3 py-2 rounded-full border border-white/10">
+              <div className="hidden sm:flex items-center gap-1.5 text-xs font-bold text-white/90 bg-black/20 backdrop-blur px-3 py-2 rounded-full border border-white/10">
                 <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
                 <span>{activeSlide.badge}</span>
               </div>

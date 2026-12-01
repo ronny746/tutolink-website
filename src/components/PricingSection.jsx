@@ -1,71 +1,72 @@
 import React, { useState } from 'react';
-import { Check, Sparkles, ArrowRight, Globe, Star, ShieldCheck, Zap, HelpCircle, HardDrive, Smartphone, Video } from 'lucide-react';
+import { Check, Sparkles, ArrowRight, Globe, Star, ShieldCheck, Zap, HelpCircle, HardDrive, Smartphone, Video, Users, FileCheck } from 'lucide-react';
 
 export default function PricingSection({ onOpenDemoModal }) {
   const [isAnnual, setIsAnnual] = useState(true);
 
   const plans = [
     {
-      id: "cbt-core",
-      name: "CBT Test Series & DPP Engine",
-      badge: "For Exam Centers & Tutors",
+      id: "basic",
+      name: "Basic Plan",
+      badge: "Offline Coaching CRM",
       monthlyPrice: 1299,
       annualPrice: 999,
-      storage: "10 GB Cloud Storage",
-      desc: "Perfect for coaching centers focusing on JEE, NEET, and Board computer exams without heavy video costs.",
+      storage: "5 GB Cloud Storage Included",
+      desc: "Complete online management for physical, offline coaching centers to store all records digitally.",
       features: [
-        "Real NTA-Pattern Computer Exam Engine (+4 / -1 Marking)",
-        "Upload Private Question Bank via Word or Excel",
-        "Automated Daily Practice Problems (DPP) Generator",
-        "10 GB Cloud Storage (Question bank & 5+ yrs test logs)",
-        "Student & Parent Web Login Portals",
-        "Instant Percentile Rank Cards & Time Analytics",
-        "Free 1-Click Excel Student Batch Migration"
-      ],
-      popular: false,
-      ctaText: "Start at ₹999/month"
-    },
-    {
-      id: "academic-ops",
-      name: "Academic Operations & Fees",
-      badge: "Most Popular For Coachings",
-      monthlyPrice: 2299,
-      annualPrice: 1799,
-      storage: "50 GB Cloud Storage",
-      desc: "The complete coaching operating system for student batches, WhatsApp fee automation, and protected study notes.",
-      features: [
-        "Everything in CBT Test Series, plus:",
-        "Automated WhatsApp Fee Due Reminders with 1-Tap UPI",
-        "Instant Digital PDF Receipts with Custom Institute Stamp",
-        "1-Tap Batch Attendance with Instant WhatsApp Absent Alerts",
-        "Protected Study Material Bank (Watermarked Chapter PDFs)",
-        "50 GB High-Speed Document & Notes Cloud Storage",
-        "Staff Roles: Director, Faculty, Typist, Accountant",
-        "Director Dynamic Controls: Doubt chat on/off anytime"
+        "Student CRM & Batch Management (1-Click Excel Import)",
+        "Weekly Batch Timetable & Classroom Roster Management",
+        "Manual Offline Exam & Marks Entry with Class Ranks",
+        "Digital Student Report Cards with Teacher Remarks",
+        "Teacher-Curated Daily DPPs (Circulated from Question Bank)",
+        "1-Tap Daily Attendance with WhatsApp Absent Alerts",
+        "Installment Fee Ledger, Cash/UPI & Stamped PDF Receipts",
+        "Study Material & Homework Sharing (5 GB Cloud Storage)",
+        "Parent Transparency Desk: Attendance, Marks & Receipts",
+        "Option to Buy Extra Storage Anytime (₹40/mo per 10 GB)"
       ],
       popular: true,
-      ctaText: "Start 14-Day Free Trial"
+      ctaText: "Start Basic at ₹999/mo"
     },
     {
-      id: "hybrid-academy",
-      name: "Hybrid Academy & Personal App",
-      badge: "Full Digital Growth",
-      monthlyPrice: 3699,
-      annualPrice: 2999,
-      storage: "200 GB Dedicated Media Storage",
-      desc: "Broadcast HD live classes, archive lecture recordings, and get your own personal branded mobile app.",
+      id: "digital",
+      name: "Digital Plan",
+      badge: "Online Tests & Hybrid",
+      monthlyPrice: 2299,
+      annualPrice: 1799,
+      storage: "25 GB Cloud Storage Included",
+      desc: "Everything in Basic plus authentic computer exams, question bank upload, and DPP practice drills.",
       features: [
-        "Everything in Academic Operations, plus:",
-        "In-House HD Live Class Studio with Digital Whiteboard",
-        "Automatic Class Recording & Anti-Piracy Cloud Library",
-        "200 GB Dedicated Media & Video Storage Quota",
-        "Public Course & Test Series Store (0% Commission)",
-        "Automated Payment Gateway & Student Self-Enrolment",
-        "Custom Website Domain (portal.yourcoaching.com)",
-        "Personal Branded Android Mobile App (Play Store APK)"
+        "Everything in Basic Plan, plus:",
+        "Real NTA-Pattern Computer Exam Simulator (+4 / -1 Marking)",
+        "Upload Private Question Bank in Word/Excel with LaTeX",
+        "Student Self-Generated DPP Practice Arena & Timed Drills",
+        "Automated AIR / Batch Rank Lists & Question Analytics",
+        "Student Doubt Resolution Desk with Voice Notes",
+        "Expanded 25 GB Secure Cloud Storage"
       ],
       popular: false,
-      ctaText: "Start Live Academy"
+      ctaText: "Start Digital at ₹1,799/mo"
+    },
+    {
+      id: "premium",
+      name: "Premium Plan",
+      badge: "Branded App & Live Academy",
+      monthlyPrice: 3699,
+      annualPrice: 2999,
+      storage: "100 GB Dedicated Media Storage",
+      desc: "Everything in Digital plus your own branded Android mobile app on Play Store and HD live classes.",
+      features: [
+        "Everything in Digital Plan, plus:",
+        "Your Own Branded Android App on Google Play Store",
+        "Your Custom Institute Domain (portal.yourcoaching.com)",
+        "In-House HD Live Class Studio with Whiteboard",
+        "Automatic Class Recording & Anti-Piracy Cloud Archive",
+        "Public Course & Test Series Store (0% Commission)",
+        "Dedicated 100 GB High-Capacity Media Storage"
+      ],
+      popular: false,
+      ctaText: "Start Premium at ₹2,999/mo"
     }
   ];
 
@@ -81,17 +82,17 @@ export default function PricingSection({ onOpenDemoModal }) {
         <div className="text-center max-w-3xl mx-auto space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white border border-[#C8DCAE] text-[#28371B] text-xs font-black uppercase tracking-wider shadow-xs">
             <Sparkles className="w-3.5 h-3.5 text-[#7B9D60]" />
-            <span>Fair &amp; Modular SaaS • Starts at Just ₹999/Month</span>
+            <span>3 Clear Tiers • Basic Starts at Just ₹999/Month</span>
           </div>
 
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#28371B] font-heading tracking-tight leading-tight">
-            Pay Only for What You Use. <br className="hidden sm:inline" />
-            <span className="text-[#7B9D60]">Zero Hidden Markups.</span>
+            Built for Offline Coachings. <br className="hidden sm:inline" />
+            <span className="text-[#7B9D60]">Ready to Scale Digitally.</span>
           </h2>
 
           <p className="text-base sm:text-lg text-[#5A7446] font-medium">
-            No forced packages. Every plan includes dedicated cloud storage and 
-            <strong className="text-[#28371B] font-black"> 0% commission on your student fees.</strong>
+            Manage your physical coaching online with our Basic CRM, or add online CBT tests and your own mobile app. 
+            <strong className="text-[#28371B] font-black"> 0% commission on all student fees.</strong>
           </p>
 
           {/* Monthly vs Annual Toggle */}
@@ -130,17 +131,15 @@ export default function PricingSection({ onOpenDemoModal }) {
               >
                 {plan.popular && (
                   <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 rounded-full bg-[#7B9D60] text-white text-[11px] font-black uppercase tracking-wider shadow-sm">
-                    {plan.badge}
+                    ⭐ RECOMMENDED FOR OFFLINE COACHING
                   </div>
                 )}
 
                 <div className="space-y-5">
                   <div>
-                    {!plan.popular && (
-                      <span className="inline-block px-2.5 py-0.5 rounded-md bg-[#ECF4E2] text-[#638249] text-[10px] font-black uppercase tracking-wider mb-2">
-                        {plan.badge}
-                      </span>
-                    )}
+                    <span className="inline-block px-2.5 py-0.5 rounded-md bg-[#ECF4E2] text-[#638249] text-[10px] font-black uppercase tracking-wider mb-2 border border-[#C1DAB0]">
+                      {plan.badge}
+                    </span>
                     <h3 className="text-xl sm:text-2xl font-black text-[#28371B] font-heading">
                       {plan.name}
                     </h3>
@@ -171,14 +170,14 @@ export default function PricingSection({ onOpenDemoModal }) {
                   <div className="p-3 rounded-xl bg-[#ECF4E2]/70 border border-[#C1DAB0] flex items-center gap-2.5">
                     <HardDrive className="w-4 h-4 text-[#638249] shrink-0" />
                     <span className="text-xs font-black text-[#28371B]">
-                      Includes {plan.storage}
+                      {plan.storage}
                     </span>
                   </div>
 
                   {/* Features */}
                   <div className="space-y-2.5 pt-1">
                     <span className="text-[11px] font-black uppercase text-[#28371B] tracking-wider block">
-                      Included In This Plan:
+                      Features Included:
                     </span>
                     {plan.features.map((feat, idx) => (
                       <div key={idx} className="flex items-start gap-2.5 text-xs text-[#28371B]">

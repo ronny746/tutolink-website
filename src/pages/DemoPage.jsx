@@ -317,30 +317,31 @@ export default function DemoPage({ onOpenDemoModal }) {
       </div>
 
       {/* 5. Bottom Quick Conversion Strip */}
-      <div className="max-w-5xl mx-auto bg-gradient-to-br from-[#28371B] via-[#4D6736] to-[#7B9D60] rounded-3xl p-7 sm:p-11 text-white shadow-xl text-center space-y-4">
-        <h3 className="text-2xl sm:text-3xl font-black font-heading text-white">
-          Like What You See in the Live Demo?
+      <div className="relative overflow-hidden max-w-4xl mx-auto rounded-3xl p-6 sm:p-10 bg-gradient-to-br from-[#12281D] via-[#1B3F2E] to-[#255234] text-white shadow-xl border border-[#7B9D60]/30 text-center space-y-4">
+        <h3 className="text-xl sm:text-3xl font-black font-heading text-white tracking-tight">
+          Ready to Launch Your Coaching's Branded Portal?
         </h3>
-        <p className="text-xs sm:text-sm text-white/85 max-w-lg mx-auto font-medium leading-relaxed">
-          Get your coaching's own private portal with your logo, brand colors, and student batches configured in under 2 hours. Free 14-day trial included.
+        <p className="text-xs sm:text-sm text-emerald-100/90 max-w-lg mx-auto font-medium leading-relaxed">
+          Get your institute website, student batches, and fee structures live in under 2 hours with our free 14-day trial.
         </p>
 
-        <div className="pt-2 flex flex-wrap items-center justify-center gap-3">
+        <div className="pt-2 flex flex-col sm:flex-row items-center justify-center gap-3 max-w-md mx-auto">
           <button
             onClick={onOpenDemoModal}
-            className="px-6 py-3.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs sm:text-sm shadow-md transition cursor-pointer"
+            className="w-full sm:w-auto px-6 py-3 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-black text-xs sm:text-sm shadow-md transition flex items-center justify-center gap-2 cursor-pointer active:scale-95"
           >
-            Claim 14-Day Free Private Setup
+            <span>Start 14-Day Free Setup</span>
+            <ArrowRight className="w-4 h-4" />
           </button>
 
           <a
             href={whatsappUrl}
             target="_blank"
             rel="noreferrer"
-            className="px-5 py-3.5 rounded-xl bg-white/15 hover:bg-white/25 border border-white/30 text-white font-bold text-xs sm:text-sm transition flex items-center gap-2 cursor-pointer"
+            className="w-full sm:w-auto px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-xs sm:text-sm transition flex items-center justify-center gap-2 cursor-pointer active:scale-95"
           >
-            <MessageCircle className="w-4 h-4 text-emerald-400" />
-            <span>Chat With Engineers on WhatsApp</span>
+            <MessageCircle className="w-4 h-4 text-[#25D366] shrink-0" />
+            <span>Chat on WhatsApp</span>
           </a>
         </div>
       </div>

@@ -21,7 +21,8 @@ import {
   Quote,
   AlertCircle,
   TrendingUp,
-  Flame
+  Flame,
+  Monitor
 } from 'lucide-react';
 
 export default function HomePage({ onNavigate, onOpenDemoModal }) {
@@ -386,12 +387,16 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
         {/* 3 Simple Options Cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           
-          {/* Card 1: Daily Essentials */}
-          <div className="bg-white rounded-3xl p-6 sm:p-7 border border-[#D9E8CA] shadow-sm hover:shadow-md transition space-y-5 flex flex-col justify-between">
+          {/* Card 1: Basic Plan (Offline Coaching CRM) */}
+          <div className="bg-white rounded-3xl p-6 sm:p-7 border-2 border-[#7B9D60] shadow-md transition space-y-5 flex flex-col justify-between relative">
+            <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-[#7B9D60] text-white text-[10px] font-black uppercase px-3 py-0.5 rounded-full shadow-xs tracking-wider">
+              ⭐ RECOMMENDED FOR OFFLINE COACHING
+            </div>
+
             <div className="space-y-4">
               <div className="flex items-center justify-between pb-3 border-b border-[#D9E8CA]/60">
                 <span className="text-[10px] font-black uppercase px-2.5 py-1 rounded-full bg-[#ECF4E2] text-[#638249] border border-[#C1DAB0]">
-                  STEP 1 • CBT &amp; TESTS
+                  TIER 1 • BASIC PLAN
                 </span>
                 <span className="text-xs font-black text-[#7B9D60]">Starts ₹999/mo</span>
               </div>
@@ -401,21 +406,88 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
               </div>
 
               <h3 className="text-lg font-black text-[#28371B] font-heading">
-                CBT Test Series &amp; DPPs
+                Offline Coaching CRM
               </h3>
 
               <p className="text-xs text-[#5A7446] leading-relaxed font-medium">
-                The core toolkit for mock computer exams, private question bank upload, and automated test grading.
+                Complete digital management for offline coaching centers to store all records online and eliminate paperwork.
               </p>
 
               <div className="p-2.5 rounded-xl bg-[#ECF4E2]/60 border border-[#C1DAB0] text-[11px] font-bold text-[#28371B] flex items-center gap-2">
-                <span>⚡ Includes 10 GB Cloud Storage</span>
+                <span>⚡ Includes 5 GB Cloud Storage (Add more anytime)</span>
               </div>
 
               <div className="space-y-2.5 pt-1 text-xs font-semibold text-[#28371B]">
                 <div className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
-                  <span>Real Computer Tests (NTA screen with +4 / -1 rules)</span>
+                  <span>Student Enrollment CRM &amp; Batches (1-Click Excel import)</span>
+                </div>
+                <div className="flex items-start gap-2">
+                  <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
+                  <span>Manual Offline Exam Marks Entry with Class Ranks</span>
+                </div>
+                <div className="flex items-start gap-2">
+                  <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
+                  <span>Digital Student Report Cards with Teacher Remarks</span>
+                </div>
+                <div className="flex items-start gap-2">
+                  <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
+                  <span>1-Tap Daily Attendance with WhatsApp Absent Alerts</span>
+                </div>
+                <div className="flex items-start gap-2">
+                  <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
+                  <span>Fee Due Reminders on WhatsApp + Stamped PDF Receipts</span>
+                </div>
+                <div className="flex items-start gap-2">
+                  <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
+                  <span>Upload Essential Study Notes &amp; Homework (5 GB Storage)</span>
+                </div>
+                <div className="flex items-start gap-2">
+                  <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
+                  <span>Parent Transparency Desk: Attendance, Marks &amp; Receipts</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="pt-4 border-t border-[#D9E8CA]/60 text-[11px] font-bold text-[#638249]">
+              ✓ Perfect for tuition centers &amp; offline coaching institutes
+            </div>
+          </div>
+
+          {/* Card 2: Digital Plan (Online Tests & Hybrid) */}
+          <div className="bg-white rounded-3xl p-6 sm:p-7 border border-[#D9E8CA] shadow-sm hover:shadow-md transition space-y-5 flex flex-col justify-between">
+            <div className="space-y-4">
+              <div className="flex items-center justify-between pb-3 border-b border-[#D9E8CA]/60">
+                <span className="text-[10px] font-black uppercase px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 border border-amber-200">
+                  TIER 2 • DIGITAL PLAN
+                </span>
+                <span className="text-xs font-bold text-[#28371B]">Starts ₹1,799/mo</span>
+              </div>
+
+              <div className="w-10 h-10 rounded-xl bg-amber-50 text-amber-800 flex items-center justify-center font-bold">
+                <Monitor className="w-5 h-5" />
+              </div>
+
+              <h3 className="text-lg font-black text-[#28371B] font-heading">
+                Online CBT Tests &amp; DPPs
+              </h3>
+
+              <p className="text-xs text-[#5A7446] leading-relaxed font-medium">
+                Everything in Basic plus authentic computer exams, question bank upload, and DPP practice drills.
+              </p>
+
+              <div className="p-2.5 rounded-xl bg-amber-50 border border-amber-200 text-[11px] font-bold text-[#28371B] flex items-center gap-2">
+                <span>⚡ Includes 25 GB Cloud Storage</span>
+              </div>
+
+              <div className="space-y-2.5 pt-1 text-xs font-semibold text-[#28371B]">
+                <div className="flex items-start gap-2">
+                  <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
+                  <span>Everything in Basic Plan included</span>
+                </div>
+                <div className="flex items-start gap-2">
+                  <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
+                  <span>Real NTA Computer Exam Simulator (+4 / -1 rules)</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
@@ -423,89 +495,30 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
                 </div>
                 <div className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
-                  <span>Daily Practice Problems (DPP) in under 60 seconds</span>
+                  <span>Daily Practice Problems (DPP) builder with timed drills</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
-                  <span>Polite WhatsApp Fee Reminders with 1-Tap UPI</span>
-                </div>
-                <div className="flex items-start gap-2">
-                  <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
-                  <span>Official Stamped PDF Fee Receipts for Parents</span>
-                </div>
-              </div>
-            </div>
-
-            <div className="pt-4 border-t border-[#D9E8CA]/60 text-[11px] font-bold text-[#638249]">
-              ✓ Perfect for tuition centers &amp; exam test series
-            </div>
-          </div>
-
-          {/* Card 2: Academic Operations & Fees */}
-          <div className="bg-white rounded-3xl p-6 sm:p-7 border-2 border-[#7B9D60] shadow-md transition space-y-5 flex flex-col justify-between relative">
-            <div className="absolute -top-3 left-1/2 -translate-x-1/2 bg-[#7B9D60] text-white text-[10px] font-black uppercase px-3 py-0.5 rounded-full shadow-xs tracking-wider">
-              ⭐ MOST POPULAR
-            </div>
-
-            <div className="space-y-4">
-              <div className="flex items-center justify-between pb-3 border-b border-[#D9E8CA]/60">
-                <span className="text-[10px] font-black uppercase px-2.5 py-1 rounded-full bg-amber-100 text-amber-800 border border-amber-200">
-                  STEP 2 • OPERATIONS
-                </span>
-                <span className="text-xs font-bold text-[#28371B]">Starts ₹1,799/mo</span>
-              </div>
-
-              <div className="w-10 h-10 rounded-xl bg-amber-50 text-amber-800 flex items-center justify-center font-bold">
-                <Video className="w-5 h-5" />
-              </div>
-
-              <h3 className="text-lg font-black text-[#28371B] font-heading">
-                Academic Suite &amp; Materials
-              </h3>
-
-              <p className="text-xs text-[#5A7446] leading-relaxed font-medium">
-                Full batch attendance, student doubt desk, and anti-leak study materials distribution.
-              </p>
-
-              <div className="p-2.5 rounded-xl bg-amber-50 border border-amber-200 text-[11px] font-bold text-[#28371B] flex items-center gap-2">
-                <span>⚡ Includes 50 GB Cloud Storage</span>
-              </div>
-
-              <div className="space-y-2.5 pt-1 text-xs font-semibold text-[#28371B]">
-                <div className="flex items-start gap-2">
-                  <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
-                  <span>Everything in CBT Tests Suite included</span>
-                </div>
-                <div className="flex items-start gap-2">
-                  <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
-                  <span>Protected PDF Notes Bank (Anti-download watermark)</span>
-                </div>
-                <div className="flex items-start gap-2">
-                  <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
-                  <span>1-Tap Attendance with Instant Absent WhatsApp Alerts</span>
+                  <span>Automated All-India / Batch Rank Lists &amp; Solutions</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
                   <span>Voice Note &amp; Photo Doubt Desk with Teacher Allocation</span>
                 </div>
-                <div className="flex items-start gap-2">
-                  <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
-                  <span>Director Dynamic Control (Disable student-to-student chats)</span>
-                </div>
               </div>
             </div>
 
             <div className="pt-4 border-t border-[#D9E8CA]/60 text-[11px] font-bold text-[#638249]">
-              ✓ For coaching centers replacing paper diaries &amp; fees
+              ✓ For coachings adding digital exam prep &amp; DPP drills
             </div>
           </div>
 
-          {/* Card 3: Live Video & Personal App */}
+          {/* Card 3: Premium Plan (Live Video & Personal App) */}
           <div className="bg-white rounded-3xl p-6 sm:p-7 border border-[#D9E8CA] shadow-sm hover:shadow-md transition space-y-5 flex flex-col justify-between">
             <div className="space-y-4">
               <div className="flex items-center justify-between pb-3 border-b border-[#D9E8CA]/60">
                 <span className="text-[10px] font-black uppercase px-2.5 py-1 rounded-full bg-blue-100 text-blue-800 border border-blue-200">
-                  STEP 3 • BRAND POWER
+                  TIER 3 • PREMIUM PLAN
                 </span>
                 <span className="text-xs font-bold text-[#5A7446]">Starts ₹2,999/mo</span>
               </div>
@@ -515,25 +528,25 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
               </div>
 
               <h3 className="text-lg font-black text-[#28371B] font-heading">
-                Live Video &amp; Personal App
+                Personal App &amp; Live Academy
               </h3>
 
               <p className="text-xs text-[#5A7446] leading-relaxed font-medium">
-                In-house live streaming studio, 200 GB media library, custom website domain, and personal mobile app.
+                In-house live streaming studio, 100 GB media library, custom website domain, and personal mobile app.
               </p>
 
               <div className="p-2.5 rounded-xl bg-blue-50 border border-blue-200 text-[11px] font-bold text-[#28371B] flex items-center gap-2">
-                <span>⚡ Includes 200 GB Media Storage</span>
+                <span>⚡ Includes 100 GB Media Storage</span>
               </div>
 
               <div className="space-y-2.5 pt-1 text-xs font-semibold text-[#28371B]">
                 <div className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
-                  <span>In-House HD Live Class Studio &amp; Auto-Recording</span>
+                  <span>Everything in Digital Plan included</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
-                  <span>Personal Branded Android App (Play Store APK)</span>
+                  <span>Your Own Branded Android App on Google Play Store</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
@@ -541,11 +554,11 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
                 </div>
                 <div className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
-                  <span>Public Course &amp; Test Series Store (0% Commission)</span>
+                  <span>In-House HD Live Class Studio &amp; Auto-Recording</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
-                  <span>Keep 100% Fees — Never pay a cut or platform tax</span>
+                  <span>Public Course &amp; Test Series Store (0% Commission)</span>
                 </div>
               </div>
             </div>
