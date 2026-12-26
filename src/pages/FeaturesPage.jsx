@@ -121,8 +121,8 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badgeColor: "bg-indigo-100 text-indigo-800 border-indigo-200",
       title: "Live Classes & Video Library",
       icon: Video,
-      desc: "Interactive live classes with student screen watermarking and 24/7 auto-saved video archives.",
-      tags: ["Low Latency", "Anti-Piracy Mark", "24/7 Batch Archive"]
+      desc: "Live classes your students join from the portal.",
+      tags: ["Batch-wise Classes", "Join from Portal"]
     },
     {
       id: "study-vault",

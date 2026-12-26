@@ -51,7 +51,7 @@ export default function DemoPage({ onOpenDemoModal }) {
       headline: 'Teacher Workspace',
       sub: 'Conduct live interactive lectures, mark attendance in 5 seconds, and grade exams.',
       highlights: [
-        'Live class studio with anti-leak student watermark & whiteboard',
+        'Live class studio with whiteboard',
         'Fast DPP & CBT exam maker from your coaching question bank',
         'Live proctor monitor (webcam snapshots & tab-switch alerts)',
         'Audio voice note & photo doubt resolution desk',
@@ -303,7 +303,7 @@ export default function DemoPage({ onOpenDemoModal }) {
               100% Free Live Sandbox Guarantee
             </h4>
             <p className="text-[11px] text-[#5A7446] font-medium leading-relaxed">
-              Feel free to create test batches, attempt exams, or generate DPPs. All demo test data safely resets every 24 hours.
+              Feel free to create test batches, attempt exams, or generate DPPs. It holds sample data only, so please don't enter real student details.
             </p>
           </div>
         </div>

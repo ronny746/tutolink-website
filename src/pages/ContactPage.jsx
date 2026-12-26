@@ -14,11 +14,12 @@ export default function ContactPage({ onOpenDemoModal, onSubmitLead }) {
 
   const [submitted, setSubmitted] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!formData.mobile || !formData.instituteName) return;
     if (onSubmitLead) {
-      onSubmitLead(formData);
+      const saved = await onSubmitLead(formData);
+      if (!saved) return;
     }
     setSubmitted(true);
   };

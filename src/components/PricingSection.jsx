@@ -62,7 +62,7 @@ export default function PricingSection({ onOpenDemoModal }) {
         "Your Custom Institute Domain (portal.yourcoaching.com)",
         "In-House HD Live Class Studio with Whiteboard",
         "Automatic Class Recording & Anti-Piracy Cloud Archive",
-        "Public Course & Test Series Store (0% Commission)",
+        "Public Course & Test Series Store (5% platform fee on sales)",
         "Dedicated 100 GB High-Capacity Media Storage"
       ],
       popular: false,
@@ -162,7 +162,7 @@ export default function PricingSection({ onOpenDemoModal }) {
                       </span>
                     </div>
                     <span className="text-[11px] text-[#5A7446] block font-medium">
-                      {isAnnual ? 'Billed annually' : 'Billed monthly'} • 0% Commission
+                      {isAnnual ? 'Billed annually' : 'Billed monthly'} • 0% Commission on Fees
                     </span>
                   </div>
 
