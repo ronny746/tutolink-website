@@ -61,7 +61,7 @@ export default function Hero({ onOpenDemoModal, onSubmitLead }) {
 
         {/* Main Headline & Benefit Subhead */}
         <div className="text-center max-w-4xl mx-auto space-y-4">
-          <h1 className="text-3xl sm:text-5xl md:text-6xl font-black text-[#1F2922] tracking-tight leading-[1.12] font-heading">
+          <h1 className="text-3xl sm:text-5xl font-black text-[#1F2922] tracking-tight leading-[1.12] font-heading">
             The Complete Operating System For <br className="hidden sm:inline" />
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#1F2922] via-[#7B9D60] to-[#55753C]">
               Coaching Institutes

@@ -143,7 +143,7 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
           </div>
 
           {/* Main Headline - Short, Catchy, High Impact */}
-          <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black leading-tight text-[#28371B] tracking-tight font-heading">
+          <h1 className="text-3xl sm:text-5xl font-black leading-tight text-[#28371B] tracking-tight font-heading">
             Your Coaching. Your Brand. <br className="hidden sm:inline" />
             <span className="relative inline-block text-[#28371B]">
               Zero Tech Headache.

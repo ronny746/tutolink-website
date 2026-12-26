@@ -56,7 +56,7 @@ export default function Faq({ onOpenDemoModal }) {
             <span>Got Questions? We Have Answers</span>
           </div>
 
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#28371B] font-heading tracking-tight">
+          <h2 className="text-3xl sm:text-4xl md:text-4xl font-black text-[#28371B] font-heading tracking-tight">
             Frequently Asked Questions
           </h2>
 
