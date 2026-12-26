@@ -20,15 +20,16 @@ export default function Hero({ onOpenDemoModal, onSubmitLead }) {
   const [ownerName, setOwnerName] = useState('');
   const [activeTab, setActiveTab] = useState('dashboard'); // 'dashboard' | 'cbt' | 'student' | 'whatsapp'
 
-  const handleQuickLeadSubmit = (e) => {
+  const handleQuickLeadSubmit = async (e) => {
     e.preventDefault();
     if (!mobileNumber) return;
     if (onSubmitLead) {
-      onSubmitLead({
+      const saved = await onSubmitLead({
         ownerName: ownerName || 'Coaching Director',
         mobile: mobileNumber,
         source: 'Hero Quick Form'
       });
+      if (!saved) return;
     }
     setMobileNumber('');
     setOwnerName('');

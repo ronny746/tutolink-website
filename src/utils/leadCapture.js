@@ -1,8 +1,41 @@
+const APP_URL = import.meta.env.VITE_APP_URL
+  || (typeof window !== "undefined" && window.location.hostname === "localhost" ? "http://localhost:3002" : "https://tutolink.in");
+
 /**
- * Submits lead data to Google Sheet / Excel webhook
+ * Sends the lead to the Tutolink CRM (Super Admin -> Demo Leads).
+ * Throws with a readable message when it was not saved.
+ */
+async function submitLeadToCrm(lead) {
+  let res;
+  try {
+    res = await fetch(`${APP_URL}/api/v1/auth/demo-request`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        name: lead.ownerName || lead.instituteName,
+        instituteName: lead.instituteName,
+        phone: lead.mobile,
+        city: lead.city,
+        studentCount: lead.studentCount,
+        featureInterest: "Website demo request",
+        message: `Target exam: ${lead.targetExam}. Preferred call time: ${lead.preferredTime}.`,
+        source: lead.source,
+      }),
+    });
+  } catch {
+    throw new Error("Could not send your request. Please check your internet connection and try again.");
+  }
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok || !data.success) {
+    throw new Error(data.message || "Could not send your request. Please try again.");
+  }
+}
+
+/**
+ * Saves a lead: first in the CRM, then a backup copy in the Google Sheet
  * @param {Object} leadData 
  */
-export async function submitLeadToGoogleSheet(leadData) {
+export async function submitLead(leadData) {
   // Configured Webhook / Google Apps Script URL
   const googleSheetUrl = import.meta.env.VITE_GOOGLE_SHEET_URL || "https://script.google.com/macros/s/AKfycbzuZfhlS2buNY1Jc_h8GXVI7VwRpUrUuzmwokGH1Qk4uTfm4eFKtBaR6sKQ99fnZtASIg/exec";
 
@@ -15,10 +48,12 @@ export async function submitLeadToGoogleSheet(leadData) {
     studentCount: leadData.studentCount || "",
     targetExam: leadData.targetExam || "JEE / NEET",
     preferredTime: leadData.preferredTime || "Morning",
-    source: "Website Lead Form"
+    source: leadData.source || "Website Lead Form"
   };
 
-  // If a Google Sheet Web App URL is configured, send the POST request
+  await submitLeadToCrm(payload);
+
+  // Backup copy: a failure here must not fail the request
   if (googleSheetUrl) {
     try {
       await fetch(googleSheetUrl, {

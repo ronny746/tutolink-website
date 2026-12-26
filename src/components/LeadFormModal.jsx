@@ -3,6 +3,7 @@ import { X, Sparkles, ShieldCheck, CheckCircle2, Building, Phone, MapPin, User, 
 import confetti from 'canvas-confetti';
 
 export default function LeadFormModal({ isOpen, onClose, onSubmitLead }) {
+  const [isSending, setIsSending] = useState(false);
   const [formData, setFormData] = useState({
     instituteName: '',
     ownerName: '',
@@ -19,12 +20,19 @@ export default function LeadFormModal({ isOpen, onClose, onSubmitLead }) {
     setFormData({ ...formData, [e.target.name]: e.target.value });
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
+    if (isSending) return;
     if (!formData.mobile || !formData.instituteName) {
       alert("Please enter Institute Name and Phone Number!");
       return;
     }
+
+    // Keep the form open with everything typed in it if the request was not saved
+    setIsSending(true);
+    const saved = await onSubmitLead(formData);
+    setIsSending(false);
+    if (!saved) return;
 
     // Trigger confetti celebrating demo registration!
     confetti({
@@ -33,7 +41,6 @@ export default function LeadFormModal({ isOpen, onClose, onSubmitLead }) {
       origin: { y: 0.6 }
     });
 
-    onSubmitLead(formData);
     onClose();
   };
 
@@ -201,9 +208,10 @@ export default function LeadFormModal({ isOpen, onClose, onSubmitLead }) {
           <div className="pt-2">
             <button
               type="submit"
-              className="w-full bg-[#7B9D60] hover:bg-[#638249] text-white font-bold py-3.5 px-6 rounded-full shadow-md hover:shadow-lg flex items-center justify-center gap-2 hover:scale-[1.01] active:scale-[0.99] transition text-xs sm:text-sm"
+              disabled={isSending}
+              className="w-full disabled:opacity-60 bg-[#7B9D60] hover:bg-[#638249] text-white font-bold py-3.5 px-6 rounded-full shadow-md hover:shadow-lg flex items-center justify-center gap-2 hover:scale-[1.01] active:scale-[0.99] transition text-xs sm:text-sm"
             >
-              <span>Confirm Demo Booking &amp; Get Free Setup</span>
+              <span>{isSending ? 'Sending…' : 'Confirm Demo Booking & Get Free Setup'}</span>
             </button>
           </div>
 

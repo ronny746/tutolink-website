@@ -4,7 +4,7 @@ import Footer from './components/Footer';
 import FloatingActionWidget from './components/FloatingActionWidget';
 import LeadFormModal from './components/LeadFormModal';
 import Toast from './components/Toast';
-import { submitLeadToGoogleSheet } from './utils/leadCapture';
+import { submitLead } from './utils/leadCapture';
 
 // Multi-Page Views
 import HomePage from './pages/HomePage';
@@ -94,12 +94,18 @@ export default function App() {
   };
 
   const handleSubmitLead = async (leadData) => {
-    console.log("Lead captured:", leadData);
-    await submitLeadToGoogleSheet(leadData);
+    try {
+      await submitLead(leadData);
+    } catch (error) {
+      setToastMessage(error.message);
+      setTimeout(() => setToastMessage(''), 8000);
+      return false;
+    }
     setToastMessage(`Thank you ${leadData.ownerName || leadData.instituteName}! Our Senior EdTech Advisor will connect with you at ${leadData.mobile}.`);
     setTimeout(() => {
       setToastMessage('');
     }, 6000);
+    return true;
   };
 
   return (

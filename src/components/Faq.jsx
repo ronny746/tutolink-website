@@ -7,7 +7,7 @@ export default function Faq({ onOpenDemoModal }) {
   const customFaqs = [
     {
       q: 'How quickly can we migrate our existing students and question papers to TutoLink?',
-      a: 'In less than 10 minutes. TutoLink includes a 1-Click Excel Migration tool. Simply export your student list or batch roster from Excel, Google Sheets, or your previous software, and upload it. Our dedicated onboarding team also provides free guided assistance to set up your first batch and test.'
+      a: 'Quickly. TutoLink includes a 1-Click Excel Migration tool. Simply export your student list or batch roster from Excel, Google Sheets, or your previous software, and upload it. Our dedicated onboarding team also provides free guided assistance to set up your first batch and test.'
     },
     {
       q: 'Will students and parents see TutoLink, or our own institute branding?',
@@ -15,23 +15,23 @@ export default function Faq({ onOpenDemoModal }) {
     },
     {
       q: 'How does TutoLink protect our video lectures and study material from piracy?',
-      a: 'We use enterprise-grade encrypted video streaming with dynamic DRM watermarking (displaying the student’s phone number and roll code on screen). Screen-recording and video downloading are strictly prevented across our mobile app and web platform, ensuring your proprietary lectures never leak onto Telegram or YouTube.'
+      a: 'Videos and notes are locked to the batches you choose, so only enrolled students can open them after logging in. No platform can fully stop someone recording a screen.',
     },
     {
-      q: 'How does automated WhatsApp fee collection work, and does it increase on-time payment?',
-      a: 'TutoLink connects with official WhatsApp Business API to send scheduled, polite fee due reminders to parents along with a 1-click UPI and Card payment link. When the parent pays, an official digital receipt is instantly generated, and your ledger updates automatically, eliminating awkward manual follow-ups.'
+      q: 'How do fee reminders and receipts work?',
+      a: 'Tutolink keeps every installment and due date in one ledger, so you see who has not paid. When you record a payment, the receipt is ready to print or share.'
     },
     {
       q: 'Does TutoLink charge any commission or revenue cut on our course sales?',
-      a: 'ZERO commission. Unlike legacy platforms that take 10% to 15% cuts of your student enrollments, TutoLink charges 0% commission. 100% of your student tuition fees and course revenue go straight to your own UPI or institute bank account.'
+      a: 'No commission on student fees. On courses you sell online through Tutolink, we charge 5% of the sale.',
     },
     {
       q: 'Our teachers and staff are non-technical. Can they create CBT mock tests easily?',
-      a: 'Absolutely. We built the test engine specifically for non-technical teachers. You can auto-generate a 30-question Daily Practice Problem (DPP) in 60 seconds by simply selecting the Subject, Chapter, and Difficulty from our 50,000+ pre-tagged question bank. Teachers can also upload custom questions in Word or Excel.'
+      a: 'Absolutely. We built the test engine specifically for non-technical teachers. You can auto-generate a 30-question Daily Practice Problem (DPP) in 60 seconds by selecting the subject, chapter and difficulty from your question bank. Teachers can also upload custom questions in Word or Excel.'
     },
     {
       q: 'Can parents monitor attendance and test progress without bothering our teachers?',
-      a: 'Yes. Parents receive a dedicated login or direct WhatsApp performance alerts. Every time attendance is marked, parents receive an instant notification if their child is absent. After every CBT test, parents can view the student’s scorecard, percentile rank, and chapter-wise strength analysis.'
+      a: 'Yes. Parents get their own login, where they see attendance, marks and fees. After every online test, parents can view the student’s scorecard, percentile rank, and chapter-wise strength analysis.'
     },
     {
       q: 'What hardware or servers do we need to run TutoLink in our coaching center?',

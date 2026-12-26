@@ -263,7 +263,7 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
             <div className="pt-3 border-t border-[#D9E8CA]/60">
               <div className="flex items-center gap-2 text-[11px] font-bold text-amber-900 bg-amber-50/80 px-3 py-1.5 rounded-xl border border-amber-200/60">
                 <AlertCircle className="w-3.5 h-3.5 text-amber-700 flex-shrink-0" />
-                <span>78% of students revise via apps every night</span>
+                <span>Give them tests and notes to use at home</span>
               </div>
             </div>
           </div>
@@ -287,14 +287,14 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
               </h3>
 
               <p className="text-xs text-[#5A7446] leading-relaxed font-medium">
-                JEE, NEET, CUET, and government exams are 100% computer-based with strict timers and negative marking. Parents refuse to pay full fees for coachings that still hand out xeroxed papers with delayed checking.
+                JEE Main and CUET are computer-based, with negative marking and a countdown timer. Students do better when they have practised in the same format.
               </p>
             </div>
 
             <div className="pt-3 border-t border-[#D9E8CA]/60">
               <div className="flex items-center gap-2 text-[11px] font-bold text-[#638249] bg-[#ECF4E2]/70 px-3 py-1.5 rounded-xl border border-[#C1DAB0]/60">
                 <CheckCircle2 className="w-3.5 h-3.5 text-[#7B9D60] flex-shrink-0" />
-                <span>NTA &amp; CUET require real computer mock drill</span>
+                <span>Practise on a real computer test screen</span>
               </div>
             </div>
           </div>
@@ -325,7 +325,7 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
             <div className="pt-3 border-t border-[#D9E8CA]/60">
               <div className="flex items-center gap-2 text-[11px] font-bold text-blue-900 bg-blue-50/80 px-3 py-1.5 rounded-xl border border-blue-200/60">
                 <Sparkles className="w-3.5 h-3.5 text-blue-600 flex-shrink-0" />
-                <span>85% of parents favor institutes with an app</span>
+                <span>Parents see attendance, marks and receipts</span>
               </div>
             </div>
           </div>
@@ -499,7 +499,7 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
                 </div>
                 <div className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
-                  <span>Automated All-India / Batch Rank Lists &amp; Solutions</span>
+                  <span>Automatic Batch Rank Lists &amp; Solutions</span>
                 </div>
                 <div className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
@@ -558,7 +558,7 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
                 </div>
                 <div className="flex items-start gap-2">
                   <Check className="w-4 h-4 text-[#7B9D60] flex-shrink-0 mt-0.5" />
-                  <span>Public Course &amp; Test Series Store (0% Commission)</span>
+                  <span>Public Course &amp; Test Series Store (5% platform fee on sales)</span>
                 </div>
               </div>
             </div>
@@ -673,7 +673,7 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
                 Want an Exact Written Proposal?
               </h4>
               <p className="text-xs text-[#5A7446] font-medium leading-relaxed">
-                Connect directly with our engineering team on WhatsApp. We will reply within 10 minutes with a transparent written quote.
+                Connect directly with our engineering team on WhatsApp. We will send you a clear written quote.
               </p>
               <a
                 href={generateWhatsAppQuoteUrl()}
@@ -813,7 +813,7 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
                 </div>
                 <div className="flex items-center gap-2">
                   <Check className="w-3.5 h-3.5 text-amber-400" />
-                  <span>Data resets safely every 24 hours</span>
+                  <span>Sample data only, no real students</span>
                 </div>
               </div>
 
@@ -982,7 +982,7 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
           </h2>
 
           <p className="text-white/85 text-xs sm:text-sm max-w-xl mx-auto leading-relaxed font-medium">
-            Save 15+ hours every week. Try TutoLink free for 14 days — no credit card, no risk.
+            Try TutoLink free for 14 days — no credit card, no risk.
           </p>
 
           <div className="pt-2 flex flex-wrap items-center justify-center gap-3.5">

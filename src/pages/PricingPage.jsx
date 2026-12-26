@@ -157,8 +157,8 @@ export default function PricingPage({ onNavigate, onOpenDemoModal }) {
         'Your Own Branded Android Mobile App published on Google Play Store',
         'Your Custom Institute Website Domain (portal.yourcoaching.com)',
         'In-house HD Live Class Studio with digital whiteboard & auto-recording',
-        'Encrypted Anti-Piracy Video Library with dynamic student watermarks',
-        'Public Course & Test Series Store (0% Commission — keep 100% fees)',
+        'Video library locked to enrolled students',
+        'Public Course & Test Series Store (5% platform fee on online course sales)',
         'Dedicated 100 GB High-Capacity Media Storage Quota'
       ],
       btnText: 'Explore Premium Plan',
@@ -252,7 +252,7 @@ export default function PricingPage({ onNavigate, onOpenDemoModal }) {
     },
     {
       q: "Do you take any percentage or cut from student fees?",
-      a: "Zero commission. 100% of all student fees paid offline or online go directly to your institute's bank account or cash counter. We charge only the transparent software subscription fee."
+      a: "No. 100% of the tuition fees you collect, offline or online, go directly to your institute's bank account or cash counter. The only exception is the online Course & Test Series Store: on courses and test series you sell online, Tutolink keeps a 5% platform fee and the rest is paid to your account."
     },
     {
       q: "Is there any setup fee, and can we test it before paying?",
@@ -350,7 +350,7 @@ export default function PricingPage({ onNavigate, onOpenDemoModal }) {
                     </span>
                   </div>
                   <span className="text-[11px] text-[#5A7446] block font-medium">
-                    {isAnnual ? 'Billed annually (Best Value)' : 'Billed monthly'} • 0% Commission
+                    {isAnnual ? 'Billed annually (Best Value)' : 'Billed monthly'} • 0% Commission on Fees
                   </span>
                 </div>
 
@@ -674,8 +674,8 @@ export default function PricingPage({ onNavigate, onOpenDemoModal }) {
                 <span className="font-black text-[#7B9D60]">14 Days (100% Free)</span>
               </div>
               <div className="flex justify-between py-1">
-                <span className="text-[#5A7446]">Course Fee Commission:</span>
-                <span className="font-black text-[#28371B]">0% (Keep 100% Revenue)</span>
+                <span className="text-[#5A7446]">Online Course Sales Fee:</span>
+                <span className="font-black text-[#28371B]">5% (rest paid to you)</span>
               </div>
             </div>
 
@@ -701,7 +701,7 @@ export default function PricingPage({ onNavigate, onOpenDemoModal }) {
             </div>
 
             <p className="text-[11px] text-[#5A7446] text-center font-medium">
-              ⚡ Guaranteed written proposal &amp; consultation within 10 minutes.
+              ⚡ Written proposal from our team after a short call.
             </p>
 
           </div>
