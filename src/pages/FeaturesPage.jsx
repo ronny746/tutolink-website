@@ -1,32 +1,10 @@
 import React, { useState } from 'react';
-import { 
-  Monitor, 
-  Video, 
-  IndianRupee, 
-  CheckCircle2, 
-  ArrowRight, 
-  Sparkles, 
-  MessageCircle, 
-  Lock, 
-  BarChart3, 
-  Users, 
-  FileText, 
-  Building2, 
+import {
+  CheckCircle2,
+  ArrowRight,
+  Sparkles,
+  MessageCircle,
   Play,
-  FileCheck,
-  UserCheck,
-  MessageSquare,
-  Mic,
-  BookOpen,
-  Trophy,
-  Target,
-  Boxes,
-  Globe,
-  ShoppingCart,
-  ShieldAlert,
-  Flame,
-  Zap,
-  Award,
   Layers,
   X,
   PhoneCall
@@ -54,7 +32,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "Core CRM",
       badgeColor: "bg-emerald-100 text-emerald-800 border-emerald-200",
       title: "Student Admissions & Batches",
-      icon: Users,
+      picture: 'courses',
       desc: "Import entire student rosters from Excel in 1 click with roll numbers and parent contacts.",
       tags: ["1-Click Excel", "Morning / Evening", "Parent Contacts"]
     },
@@ -65,7 +43,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "< 5s Speed",
       badgeColor: "bg-teal-100 text-teal-800 border-teal-200",
       title: "1-Tap Attendance & WhatsApp",
-      icon: UserCheck,
+      picture: 'attendance',
       desc: "Mark batch in 5s. Absent students trigger instant automated WhatsApp alerts to parents.",
       tags: ["< 5s Mark", "Instant WhatsApp", "Monthly % Log"]
     },
@@ -76,7 +54,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "Marks & Ranks",
       badgeColor: "bg-amber-100 text-amber-800 border-amber-200",
       title: "Offline Test Marks & Report Cards",
-      icon: FileCheck,
+      picture: 'tests',
       desc: "Fast tabular marks input for pen-paper tests with auto-generated class ranks and scorecards.",
       tags: ["Tabular Marks", "Auto Class Rank", "Digital Scorecards"]
     },
@@ -87,7 +65,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "0% Commission",
       badgeColor: "bg-blue-100 text-blue-800 border-blue-200",
       title: "WhatsApp Fee Due Alerts",
-      icon: IndianRupee,
+      picture: 'fees',
       desc: "Polite automated WhatsApp due reminders with direct 1-tap UPI and official stamped PDF receipts.",
       tags: ["Polite WhatsApp", "1-Tap UPI", "Stamped PDF Receipt"]
     },
@@ -98,7 +76,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "NTA Layout",
       badgeColor: "bg-purple-100 text-purple-800 border-purple-200",
       title: "Real NTA Computer Exam Simulator",
-      icon: Monitor,
+      picture: 'tests',
       desc: "Authentic JEE/NEET test screen with +4/-1 marking, countdown timers, and instant AIR ranks.",
       tags: ["+4 / -1 Rules", "Palette Colors", "AIR Rank Card"]
     },
@@ -109,7 +87,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "100% Private",
       badgeColor: "bg-slate-100 text-slate-800 border-slate-200",
       title: "Private Question Bank Vault",
-      icon: FileText,
+      picture: 'homework',
       desc: "Upload questions in Word (.docx) or Excel with LaTeX formulas. Strict private tenant isolation.",
       tags: ["Word / Excel Upload", "LaTeX Supported", "Zero Lock-In"]
     },
@@ -120,7 +98,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "Anti-Leak",
       badgeColor: "bg-indigo-100 text-indigo-800 border-indigo-200",
       title: "Live Classes & Video Library",
-      icon: Video,
+      picture: 'live',
       desc: "Live classes your students join from the portal.",
       tags: ["Batch-wise Classes", "Join from Portal"]
     },
@@ -131,7 +109,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "Download Lock",
       badgeColor: "bg-emerald-100 text-emerald-800 border-emerald-200",
       title: "Protected Study Notes Library",
-      icon: BookOpen,
+      picture: 'notes',
       desc: "Share chapter PDF notes and formula sheets with in-browser protection against downloads.",
       tags: ["Download Blocked", "Chapter Folders", "Dedicated Storage"]
     },
@@ -142,7 +120,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "Daily Streaks",
       badgeColor: "bg-amber-100 text-amber-800 border-amber-200",
       title: "60-Second DPP Builder",
-      icon: Target,
+      picture: 'dpp',
       desc: "Curate 10-15 question daily practice problem sheets with study streak counters for students.",
       tags: ["60s Generation", "Timed Drills", "Streak Badges"]
     },
@@ -153,7 +131,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "Voice & Photo",
       badgeColor: "bg-teal-100 text-teal-800 border-teal-200",
       title: "Audio & Photo Doubt Desk",
-      icon: Mic,
+      picture: 'doubts',
       desc: "Students snap doubt photos or record voice notes; teachers reply with audio or LaTeX formulas.",
       tags: ["Photo Upload", "Voice Notes", "Teacher Allocation"]
     },
@@ -164,7 +142,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "60-Second Maker",
       badgeColor: "bg-sky-100 text-sky-800 border-sky-200",
       title: "Balanced AI Test Paper Maker",
-      icon: Zap,
+      picture: 'practice',
       desc: "Auto-balances difficulty ratio (40% Easy, 40% Med, 20% Hard) with full step-by-step answer keys.",
       tags: ["Instant Balance", "Complete Solutions", "Printable PDF"]
     },
@@ -175,7 +153,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "Diagnostics",
       badgeColor: "bg-rose-100 text-rose-800 border-rose-200",
       title: "Weakness Diagnostic Heatmaps",
-      icon: BarChart3,
+      picture: 'performance',
       desc: "Visual charts reveal weak chapters and time spent per question to guide teacher revision.",
       tags: ["Weak Chapter Alert", "Time Per Question", "Batch Trends"]
     },
@@ -186,7 +164,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "Single Session",
       badgeColor: "bg-red-100 text-red-800 border-red-200",
       title: "Single-Tab Anti-Sharing Lock",
-      icon: ShieldAlert,
+      picture: 'complaints',
       desc: "Stops multiple students from pooling money and sharing a single paid login across different phones.",
       tags: ["Single Session", "IP Detection", "Revenue Shield"]
     },
@@ -197,7 +175,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "Anti-Cheating",
       badgeColor: "bg-slate-100 text-slate-800 border-slate-200",
       title: "Live Exam WebCam Proctoring",
-      icon: Lock,
+      picture: 'timetable',
       desc: "Full-screen test lock with tab-switch violation warnings and periodic webcam snapshots.",
       tags: ["Tab-Switch Alert", "Webcam Snapshots", "Copy-Paste Blocked"]
     },
@@ -208,7 +186,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "Admissions",
       badgeColor: "bg-emerald-100 text-emerald-800 border-emerald-200",
       title: "Public Talent Search Tests (/e/[id])",
-      icon: Globe,
+      picture: 'notices',
       desc: "Share open scholarship mock tests on WhatsApp to capture verified student numbers and leads.",
       tags: ["Public Link", "Lead Phone Capture", "Auto Discount"]
     },
@@ -219,7 +197,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "Ranks",
       badgeColor: "bg-amber-100 text-amber-800 border-amber-200",
       title: "Batch Leaderboards & Toppers",
-      icon: Trophy,
+      picture: 'results',
       desc: "Live batch rank leaderboard and consistency streaks to drive daily student exam practice.",
       tags: ["Batch Top Ranks", "Percentile Score", "Weekly Badges"]
     },
@@ -230,7 +208,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "No Spam",
       badgeColor: "bg-blue-100 text-blue-800 border-blue-200",
       title: "Batch Announcements & Polls",
-      icon: MessageSquare,
+      picture: 'chats',
       desc: "Clean broadcast-only updates, timetable circulars, and interactive live classroom polls.",
       tags: ["Broadcast Only", "Timetable Alerts", "Live Polls"]
     },
@@ -241,7 +219,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "Marketing",
       badgeColor: "bg-purple-100 text-purple-800 border-purple-200",
       title: "Custom Discount Promo Codes",
-      icon: Flame,
+      picture: 'fees',
       desc: "Create flat-off or percentage discount coupon codes with custom expiry dates and usage limits.",
       tags: ["Flat / % Off", "Expiry Dates", "Counselor Attribution"]
     },
@@ -252,7 +230,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "Logistics",
       badgeColor: "bg-teal-100 text-teal-800 border-teal-200",
       title: "Books & Inventory Tracker",
-      icon: Boxes,
+      picture: 'notes',
       desc: "Track printed textbook modules, coaching bags, uniform sets, and OMR sheets with stock alerts.",
       tags: ["Study Kits", "Stock Alerts", "Uniforms & Bags"]
     },
@@ -263,7 +241,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "Direct Sales",
       badgeColor: "bg-blue-100 text-blue-800 border-blue-200",
       title: "Online Course Store (/course/[id])",
-      icon: ShoppingCart,
+      picture: 'courses',
       desc: "Sell your crash courses and test series bundles online with multi-validity tiers and UPI checkout.",
       tags: ["Public Store", "Multi-Validity", "Instant Enrollment"]
     },
@@ -274,7 +252,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "Instant Check",
       badgeColor: "bg-emerald-100 text-emerald-800 border-emerald-200",
       title: "Self-Paced Chapter Practice",
-      icon: Award,
+      picture: 'practice',
       desc: "Chapter-by-chapter practice with immediate green/red correctness feedback and full solutions.",
       tags: ["Instant Feedback", "My Mistakes Vault", "Chapter Filter"]
     },
@@ -285,7 +263,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       badge: "Zero Lost Leads",
       badgeColor: "bg-amber-100 text-amber-800 border-amber-200",
       title: "Walk-in Inquiry Follow-Up CRM",
-      icon: Building2,
+      picture: 'teachers',
       desc: "Log walk-in parent inquiries at the front desk, assign counselors, and track demo conversions.",
       tags: ["Parent Follow-ups", "Demo Tracking", "Zero Lost Leads"]
     }
@@ -386,7 +364,6 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
       {/* 3. COMPACT & PUNCHY CARDS GRID (No documentation wall of text) */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3.5 sm:gap-4 max-w-6xl mx-auto">
         {filteredFeatures.map((feat) => {
-          const Icon = feat.icon;
           return (
             <div 
               key={feat.id}
@@ -395,9 +372,7 @@ export default function FeaturesPage({ onOpenDemoModal, onNavigate }) {
               <div className="space-y-2">
                 {/* Header: Icon + Category Badge */}
                 <div className="flex items-center justify-between">
-                  <div className="w-8 h-8 rounded-xl bg-[#ECF4E2] text-[#638249] flex items-center justify-center font-bold">
-                    <Icon className="w-4 h-4 text-[#7B9D60]" />
-                  </div>
+                  <img src={`/pictures/${feat.picture}.webp`} alt="" width="48" height="48" loading="lazy" />
                   <span className={`text-[9px] font-black uppercase px-2 py-0.5 rounded-full border ${feat.badgeColor}`}>
                     {feat.badge}
                   </span>
