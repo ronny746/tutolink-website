@@ -113,9 +113,9 @@ export default function ContactPage({ onOpenDemoModal, onSubmitLead }) {
                   <MapPin className="w-5 h-5" />
                 </div>
                 <div>
-                  <p className="font-black text-[#28371B]">Lucknow EdTech HQ</p>
+                  <p className="font-black text-[#28371B]">Office</p>
                   <p className="text-[#5A7446] text-xs leading-relaxed mt-0.5">
-                    Gomti Nagar, Lucknow, Uttar Pradesh — 226010, India
+                    Raja Park, Jaipur, Rajasthan 302004
                   </p>
                 </div>
               </div>

@@ -1,28 +1,21 @@
 import React, { useState } from 'react';
-import { 
-  Building2, 
-  GraduationCap, 
-  Users, 
-  User, 
-  MessageCircle, 
-  ArrowRight, 
-  CheckCircle2, 
-  ShieldCheck, 
-  Sparkles, 
-  Video, 
-  Smartphone, 
-  Play, 
-  Clock, 
+import {
+  Building2,
+  GraduationCap,
+  Users,
+  User,
+  MessageCircle,
+  ArrowRight,
+  CheckCircle2,
+  ShieldCheck,
+  Sparkles,
+  Video,
+  Play,
   HeartHandshake,
   Check,
-  FileCheck,
-  Phone,
-  HelpCircle,
   Quote,
   AlertCircle,
-  TrendingUp,
-  Flame,
-  Monitor
+  Flame
 } from 'lucide-react';
 
 export default function HomePage({ onNavigate, onOpenDemoModal }) {
@@ -247,9 +240,7 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
                 <span className="text-[11px] font-bold text-amber-800">Evening Study Gap</span>
               </div>
 
-              <div className="w-10 h-10 rounded-2xl bg-amber-50 text-amber-800 flex items-center justify-center font-bold">
-                <Smartphone className="w-5 h-5 text-amber-700" />
-              </div>
+              <img src="/pictures/live.webp" alt="" width="56" height="56" loading="lazy" />
 
               <h3 className="text-base sm:text-lg font-black text-[#28371B] font-heading leading-snug">
                 Where do your students go after 7 PM?
@@ -278,9 +269,7 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
                 <span className="text-[11px] font-bold text-[#638249]">Exam Shift</span>
               </div>
 
-              <div className="w-10 h-10 rounded-2xl bg-[#ECF4E2] text-[#638249] flex items-center justify-center font-bold">
-                <FileCheck className="w-5 h-5 text-[#7B9D60]" />
-              </div>
+              <img src="/pictures/tests.webp" alt="" width="56" height="56" loading="lazy" />
 
               <h3 className="text-base sm:text-lg font-black text-[#28371B] font-heading leading-snug">
                 Paper tests can’t prepare for online exams
@@ -309,9 +298,7 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
                 <span className="text-[11px] font-bold text-blue-800">Admission Battle</span>
               </div>
 
-              <div className="w-10 h-10 rounded-2xl bg-blue-50 text-blue-800 flex items-center justify-center font-bold">
-                <TrendingUp className="w-5 h-5 text-blue-700" />
-              </div>
+              <img src="/pictures/performance.webp" alt="" width="56" height="56" loading="lazy" />
 
               <h3 className="text-base sm:text-lg font-black text-[#28371B] font-heading leading-snug">
                 Tech-ready coachings are taking the admissions
@@ -401,9 +388,7 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
                 <span className="text-xs font-black text-[#7B9D60]">Starts ₹999/mo</span>
               </div>
 
-              <div className="w-10 h-10 rounded-xl bg-[#ECF4E2] text-[#638249] flex items-center justify-center font-bold">
-                <FileCheck className="w-5 h-5" />
-              </div>
+              <img src="/pictures/courses.webp" alt="" width="56" height="56" loading="lazy" />
 
               <h3 className="text-lg font-black text-[#28371B] font-heading">
                 Offline Coaching CRM
@@ -464,9 +449,7 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
                 <span className="text-xs font-bold text-[#28371B]">Starts ₹1,799/mo</span>
               </div>
 
-              <div className="w-10 h-10 rounded-xl bg-amber-50 text-amber-800 flex items-center justify-center font-bold">
-                <Monitor className="w-5 h-5" />
-              </div>
+              <img src="/pictures/tests.webp" alt="" width="56" height="56" loading="lazy" />
 
               <h3 className="text-lg font-black text-[#28371B] font-heading">
                 Online CBT Tests &amp; DPPs
@@ -523,9 +506,7 @@ export default function HomePage({ onNavigate, onOpenDemoModal }) {
                 <span className="text-xs font-bold text-[#5A7446]">Starts ₹2,999/mo</span>
               </div>
 
-              <div className="w-10 h-10 rounded-xl bg-blue-50 text-blue-800 flex items-center justify-center font-bold">
-                <Smartphone className="w-5 h-5" />
-              </div>
+              <img src="/pictures/homework.webp" alt="" width="56" height="56" loading="lazy" />
 
               <h3 className="text-lg font-black text-[#28371B] font-heading">
                 Personal App &amp; Live Academy
